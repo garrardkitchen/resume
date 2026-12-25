@@ -12,7 +12,9 @@
             "AI Foundry",
             "Foundry IQ",
             "MS Agent Framework",
-            "Hermes Agent (+ desktop & remote)"
+            "Hermes Agent (+ desktop & remote)",
+            "Cursor",
+            "Grok Bot"
         ]
     },
     {
@@ -183,7 +185,9 @@
         "grouping": "Languages, Operating Systems, Frameworks",
         "skills": [
             "C#",
+            "Rust",
             "Blazor",
+            "Tauri",
             "Aspire 13.2",
             "AZD (Azure Developer CLI)",
             "NodeJS",
@@ -249,8 +253,12 @@
             "Claude Code CLI",
             "GitHub Copilot",
             "GitHub Copilot CLI",
+            "Cursor",
             "Visual Studio",
             "VSCode",
+            "Zed",
+            "Kiro",
+            "KiroCrew",
             "Rider",
             "IntelliJ",
             "PyCharm",

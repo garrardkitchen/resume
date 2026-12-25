@@ -7,6 +7,13 @@
     "meta": "Microsoft Store · Free + Pro · Developer productivity"
   },
   {
+    "name": "CVE Hunter",
+    "mark": "CH",
+    "description": "A Rust CLI engine and Tauri desktop control plane that scan repositories, enrich findings with KEV and EPSS, and prove remediations before opening a pull request.",
+    "url": "https://github.com/garrardkitchen/cve-hunter-cli",
+    "meta": "Rust · Tauri · CLI + desktop · Security"
+  },
+  {
     "name": "MCP Explorer X",
     "mark": "MX",
     "description": "A Docker-first developer workbench for exploring MCP tools, prompts and resources, building workflows, and working with multiple LLM providers.",

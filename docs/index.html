@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
@@ -11,10 +11,10 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Garrard Kitchen · Azure Cloud Native Lead">
   <meta property="og:description" content="Azure Cloud Native Lead and Fujitsu Distinguished Engineer helping organisations build secure, scalable cloud platforms, applications and developer tooling.">
-  <meta property="og:url" content="https://www.garrardkitchen.com/">
-  <meta property="og:image" content="https://www.garrardkitchen.com/img/og-northstar.png">
+  <meta property="og:url" content="http://localhost:1313/">
+  <meta property="og:image" content="http://localhost:1313/img/og-northstar.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://www.garrardkitchen.com/">
+  <link rel="canonical" href="http://localhost:1313/">
   <link rel="icon" href="https://1.gravatar.com/avatar/0712c9aafba9dc1e84056dcba1b3183dd07d18c995e01b0f754d42ef348218fe">
   <link rel="stylesheet" href="/css/northstar.css">
   <meta name="generator" content="Hugo 0.169.0">
@@ -25,7 +25,8 @@
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "jgzu82wm8n");
-  </script>
+</script>
+
 </head>
 <body class="home">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -83,7 +84,7 @@
 <div class="proof-wrap shell">
   <section class="proof-row" aria-label="Professional highlights">
     <div class="proof"><strong>30+ years</strong><span>Engineering and technical leadership</span></div>
-    <div class="proof"><strong>7 tools</strong><span>Documented developer products</span></div>
+    <div class="proof"><strong>8 tools</strong><span>Documented developer products</span></div>
     <div class="proof"><strong>Distinguished</strong><span>Fujitsu engineering recognition, 2024</span></div>
     <div class="proof"><strong>Platform → code</strong><span>Infrastructure and applications</span></div>
   </section>
@@ -184,11 +185,31 @@
   </div>
 </article>
 
+    <article class="cve-hunter-showcase" id="cve-hunter" aria-labelledby="cve-hunter-title">
+  <p class="eyebrow">Featured security tools</p>
+  <h3 id="cve-hunter-title">CVE Hunter — a CLI engine and desktop control plane for proving vulnerability fixes</h3>
+  <p>I built CVE Hunter as a pair. CVE Hunter CLI is the Rust engine, shipped as the <code>cve-hunter</code> command with prebuilt binaries for macOS (Apple Silicon and Intel), Linux (x64 and arm64) and Windows (x64). Each release includes SHA-256 checksums, Trivy SBOMs in CycloneDX and SPDX, and build attestations.</p>
+  <p>The CLI scans repositories against live OSV advisories, then enriches findings with CISA KEV and FIRST EPSS. It flags direct versus transitive dependencies and imported reachability, and exports JSON, SARIF 2.1.0 for GitHub, GitLab and Azure DevOps, and CycloneDX 1.5 SBOMs. Proof-gated remediation applies patch and minor fixes on a new branch, then rescans, builds and runs tests before calling a fix Proved. Optional AI-assisted repair follows the repository’s own AI instructions—<code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>.cursor/rules</code>, <code>.kiro/steering</code> and Copilot instructions—records file-level reasons, writes Architecture Decision Records when a change is architectural, and retains reusable lessons. Live advisory feeds (<code>advisories --since</code> across OSV, NVD, KEV, EPSS and GHSA), baseline diffing and CI gates (<code>--fail-on kev|critical|high</code>) take the same checks into pipelines.</p>
+  <p>CVE Hunter Command is the desktop control plane, built with Tauri, Rust and TypeScript. It bundles the <code>cve-hunter</code> CLI and runs locally, so repositories, findings and keys stay on the machine. Packaged for Windows as MSI and as MSIX for the Microsoft Store, it provides Dashboard, Repos, CVEs, Fix Queue, Audit and Settings views. It watches live advisory feeds and can automatically scan affected repositories and open verified or draft pull requests on GitHub, GitLab or Azure DevOps. Builds and tests run in Docker for the proof gate, with weekly evergreen updates, SARIF uploads and one-click CI pipeline setup.</p>
+  <div class="cve-hunter-actions">
+    <a class="text-link" href="https://github.com/garrardkitchen/cve-hunter-cli">View CVE Hunter CLI on GitHub <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="https://github.com/garrardkitchen/cve-hunter-cli/releases">Download CLI releases <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="https://github.com/garrardkitchen/cve-hunter-cli/blob/main/docs/training.md">Read the CLI and Command training guide <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="https://blog.garrardkitchen.com/engineering/twelve-hours-to-patch/">Twelve hours to patch <span aria-hidden="true">↗</span></a>
+  </div>
+</article>
+
     <div class="tool-grid">
       
         <a class="tool-card" href="https://termorq-docs.garrardkitchen.com/">
           <span class="tool-mark" aria-hidden="true">TQ</span>
           <span class="tool-copy"><strong>Termorq</strong><span>An intelligent desktop terminal bringing shells, AI, runbooks, workflows, API and MCP testing, and forge integrations together.</span><small>Microsoft Store · Free &#43; Pro · Developer productivity</small></span>
+          <span class="tool-arrow" aria-hidden="true">↗</span>
+        </a>
+      
+        <a class="tool-card" href="https://github.com/garrardkitchen/cve-hunter-cli">
+          <span class="tool-mark" aria-hidden="true">CH</span>
+          <span class="tool-copy"><strong>CVE Hunter</strong><span>A Rust CLI engine and Tauri desktop control plane that scan repositories, enrich findings with KEV and EPSS, and prove remediations before opening a pull request.</span><small>Rust · Tauri · CLI &#43; desktop · Security</small></span>
           <span class="tool-arrow" aria-hidden="true">↗</span>
         </a>
       
@@ -300,14 +321,14 @@
     
     
     <div class="skills-heading">
-      <div><h3>Skills</h3><p>397 entries across 24 capability groups, sourced directly from the résumé data.</p></div>
+      <div><h3>Skills</h3><p>405 entries across 24 capability groups, sourced directly from the résumé data.</p></div>
       <div class="skill-actions"><label class="skill-search"><span class="sr-only">Filter skills</span><input type="search" placeholder="Filter skills…" data-skill-search></label><button class="quiet-button" type="button" data-skills-toggle aria-expanded="false">Expand all</button></div>
     </div>
     <p class="skill-empty" data-skill-empty hidden>No matching skills found.</p>
     <div class="skill-groups" data-skill-groups>
       
         <details class="skill-group" data-skill-group open>
-          <summary><span>AI</span><small>11 capabilities</small><i aria-hidden="true"></i></summary>
+          <summary><span>AI</span><small>13 capabilities</small><i aria-hidden="true"></i></summary>
           <ul>
             
               <li data-skill="llm">LLM</li>
@@ -331,6 +352,10 @@
               <li data-skill="ms agent framework">MS Agent Framework</li>
             
               <li data-skill="hermes agent (&#43; desktop &amp; remote)">Hermes Agent (&#43; desktop &amp; remote)</li>
+            
+              <li data-skill="cursor">Cursor</li>
+            
+              <li data-skill="grok bot">Grok Bot</li>
             
           </ul>
         </details>
@@ -634,12 +659,16 @@
         </details>
       
         <details class="skill-group" data-skill-group>
-          <summary><span>Languages, Operating Systems, Frameworks</span><small>26 capabilities</small><i aria-hidden="true"></i></summary>
+          <summary><span>Languages, Operating Systems, Frameworks</span><small>28 capabilities</small><i aria-hidden="true"></i></summary>
           <ul>
             
               <li data-skill="c#">C#</li>
             
+              <li data-skill="rust">Rust</li>
+            
               <li data-skill="blazor">Blazor</li>
+            
+              <li data-skill="tauri">Tauri</li>
             
               <li data-skill="aspire 13.2">Aspire 13.2</li>
             
@@ -751,7 +780,7 @@
         </details>
       
         <details class="skill-group" data-skill-group>
-          <summary><span>IDEs, Dev Tools &amp; Productivities Tools</span><small>25 capabilities</small><i aria-hidden="true"></i></summary>
+          <summary><span>IDEs, Dev Tools &amp; Productivities Tools</span><small>29 capabilities</small><i aria-hidden="true"></i></summary>
           <ul>
             
               <li data-skill="claude code">Claude Code</li>
@@ -762,9 +791,17 @@
             
               <li data-skill="github copilot cli">GitHub Copilot CLI</li>
             
+              <li data-skill="cursor">Cursor</li>
+            
               <li data-skill="visual studio">Visual Studio</li>
             
               <li data-skill="vscode">VSCode</li>
+            
+              <li data-skill="zed">Zed</li>
+            
+              <li data-skill="kiro">Kiro</li>
+            
+              <li data-skill="kirocrew">KiroCrew</li>
             
               <li data-skill="rider">Rider</li>
             
