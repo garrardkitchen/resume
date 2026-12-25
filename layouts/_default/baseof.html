@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="{{ "css/northstar.css" | relURL }}">
   {{ hugo.Generator }}
   {{ block "headfiles" . }}{{ end }}
+  {{ partial "custom/head-end.html" . }}
 </head>
 <body class="{{ if .IsHome }}home{{ else }}interior{{ end }}">
   <a class="skip-link" href="#main-content">Skip to content</a>
